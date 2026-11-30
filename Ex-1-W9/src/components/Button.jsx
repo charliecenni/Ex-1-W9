@@ -1,7 +1,7 @@
 import "./button.css"
 
-function Button({text }){
-    return <button className="my-button">Il mio primo bottone</button>;
+const Button = function (props){
+    return <button className="my-button">{props.text}</button>;
 
 }
 export default Button;
